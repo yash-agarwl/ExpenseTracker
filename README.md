@@ -24,7 +24,7 @@ A full-stack web application for managing personal finances by tracking income a
 ![Income](screenshots/income.png)
 
 ### Expense Management
-![Expenses](screenshots/expenses.png)
+![Expenses](screenshots/expense.png)
 
 ## Technology Stack
 
